@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fddb92, #d1fdff);
+}
+
+.wrapper {
+    width: 780px;
+    background: #141414;
+    padding: 35px 40px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.wrapper header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+header h2 {
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+header .column {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .column span{
+    font-weight: 500;
+    color: #fff;
+}
+
+.piano-keys {
+    position: relative;
+    display: flex;
+    margin-top: 40px;
+    height: 260px;
+    list-style: none;
+}
+
+/* WHITE KEYS */
+.key-white {
+    width: 70px;
+    height: 230px;
+    background: linear-gradient(#fff 96%, #eee 4%);
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    margin-right: 2px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* BLACK KEYS */
+.key-black {
+    width: 44px;
+    height: 140px;
+    background: linear-gradient(#333, #000);
+    border-radius: 0 0 5px 5px;
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+    margin: 0 -22px;
+}
+
+.piano-keys li span {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 15px;
+    color: #777;
+}
+
+.key-black span {
+    color: #fff;
+}
+
+.hide-keys span {
+    opacity: 0;
+}
+
+.key.active {
+    background: #ffc400 !important;
+}
